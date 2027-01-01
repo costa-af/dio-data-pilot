@@ -24,7 +24,7 @@ Projeto desenvolvido para o desafio final da trilha Python / Dados da DIO (Digit
 
 1. Clone o repositório e instale as dependências:
    ```bash
-   git clone [https://github.com/costa-af/dio-data-pilot.git](https://github.com/costa-af/dio-data-pilot.git)
+   git clone https://github.com/costa-af/dio-data-pilot.git
    cd dio-data-pilot
    pip install -r requirements.txt
    ```
