@@ -1,0 +1,7 @@
+order_id,data,produto,category,customer_id,city,canal,quantity,unit_price,status
+1,2026-01-10,Mouse Gamer,Perifericos,10,Rio de Janeiro,Web,1,150.00,concluido
+2,2026-01-15,Teclado USB,Perifericos,11,Sao Paulo,App,2,120.00,Concluído
+3,2026-01-20,Hub USB,Acessorios,12,Belo Horizonte,Web,1,80.00,cancelado
+1,2026-01-10,Mouse Gamer,Perifericos,10,Rio de Janeiro,Web,1,150.00,concluido
+4,2026-02-05,Luminaria LED,Casa,13,Curitiba,Loja,1,210.00,CANCELADO
+5,2026-02-18,Webcam HD,Eletronicos,14,Recife,Web,1,320.00,concluido
